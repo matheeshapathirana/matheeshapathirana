@@ -5,7 +5,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=matheeshapathirana&label=Profile%20views&color=0e75b6&style=flat" alt="matheeshapathirana" /> </p>
 
 
-## [Discord Server 😎](https://discord.gg/RSCdKeKB5X) | [Website](https://matheeshapathiranagd.rf.gd)
+## [Discord Server 😎](https://discord.gg/RSCdKeKB5X) | [Website](https://matheeshapathiranagd.dev)
 <a href="https://discord.gg/RSCdKeKB5X"><img src="https://discord.com/api/guilds/1121457935822901278/widget.png?style=banner2"></a>
 <div align="center">
   <a width="100%" href="https://discord.gg/RSCdKeKB5X"  target="_blank">
