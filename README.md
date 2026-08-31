@@ -21,10 +21,10 @@
 # 📊GitHub Stats :
 
 <p align="center">
-<a href="http://www.github.com/matheeshapathirana"><img src="https://github-readme-stats-sigma-five.vercel.app//api?username=matheeshapathirana&show_icons=true&theme=tokyonight&bg_color=0D1117" /></a></a></p>
+<a href="http://www.github.com/matheeshapathirana"><img src="https://github-stats-extended.vercel.app//api?username=matheeshapathirana&show_icons=true&theme=tokyonight&bg_color=0D1117" /></a></a></p>
 
 <p align="center">
-<a href="http://www.github.com/matheeshapathirana"><img src="https://github-readme-stats.vercel.app//api/top-langs/?username=matheeshapathirana&layout=compact&langs_count=8&theme=tokyonight&bg_color=0D1117" /></a></a></p>
+<a href="http://www.github.com/matheeshapathirana"><img src="https://github-stats-extended.vercel.app//api/top-langs/?username=matheeshapathirana&layout=compact&langs_count=8&theme=tokyonight&bg_color=0D1117" /></a></a></p>
 
 <p align="center">
     <a href="https://github.com/matheeshapathirana/github-readme-streak-stats">
@@ -34,7 +34,7 @@
 
 ## 🏆GitHub Trophies
 <p align="center">
-<a href="http://www.github.com/matheeshapathirana"><img src="https://trophygh.kolioaris.xyz/?username=matheeshapathirana&theme=darkhub&column=4&margin-w=15&margin-h=15" /></a></a></p>
+<a href="http://www.github.com/matheeshapathirana"><img src="https://github-trophies.devomb.com/?username=matheeshapathirana&theme=darkhub&column=4&margin-w=15&margin-h=15" /></a></a></p>
 
 ### ✍️Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
